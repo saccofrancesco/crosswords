@@ -24,7 +24,7 @@ jiter==0.19.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 MarkupSafe==3.0.4
-narwhals==2.30.0
+narwhals==2.31.0
 numpy==2.5.5
 openai==3.66.0
 packaging==26.4
