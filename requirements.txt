@@ -17,7 +17,7 @@ httpcore2==2.18.1
 httptools==0.9.0
 httpx==0.29.0
 httpx2==2.18.1
-idna==3.21
+idna==3.22
 itsdangerous==2.2.0
 Jinja2==3.1.6
 jiter==0.19.0
@@ -35,7 +35,7 @@ protobuf==7.37.0
 pyarrow==26.0.1
 pydantic==2.14.4
 pydantic_core==2.50.5
-pydeck==0.9.3
+pydeck==0.9.4
 python-dateutil==4.0.0
 python-multipart==0.0.34
 pytz==2026.6
