@@ -26,7 +26,7 @@ jsonschema-specifications==2025.9.1
 MarkupSafe==3.0.4
 narwhals==2.31.0
 numpy==2.5.5
-openai==3.69.1
+openai==3.71.0
 packaging==26.4
 pandas==3.1.2
 pillow==13.0.0
@@ -51,12 +51,12 @@ streamlit==1.68.0
 tenacity==9.2.1
 toml==0.10.2
 tornado==6.6.2
-tqdm==4.70.1
+tqdm==4.70.2
 truststore==0.10.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
-urllib3==2.8.0
-uvicorn==0.57.0
+urllib3==2.8.1
+uvicorn==0.58.0
 watchdog==7.1.1
 websockets==17.4
