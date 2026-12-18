@@ -20,13 +20,13 @@ httpx2==2.18.1
 idna==3.22
 itsdangerous==2.2.0
 Jinja2==3.1.6
-jiter==0.20.1
+jiter==0.21.0
 jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 MarkupSafe==3.0.4
 narwhals==2.31.0
 numpy==2.5.5
-openai==3.72.0
+openai==3.73.0
 packaging==26.4
 pandas==3.1.2
 pillow==13.0.0
